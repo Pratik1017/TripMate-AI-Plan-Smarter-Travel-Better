@@ -1,0 +1,17 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+langchain-tavily
+psycopg[binary]
+psycopg_pool
+python-dotenv
+tavily-python
+requests
+streamlit
+
+langgraph-checkpoint-postgres
+langgraph-checkpoint-sqlite
+pandas
+
+
