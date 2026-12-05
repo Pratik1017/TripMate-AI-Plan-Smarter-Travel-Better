@@ -315,7 +315,7 @@ Check out the project demonstration:
 Aspiring Data Scientist | Machine Learning Engineer | Agentic AI Developer
 
 - GitHub: https://github.com/Pratik1017
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/pratikrdeshmukh/
 - Email: pratikrdeshmukh9@gmail.com
 
 ---
